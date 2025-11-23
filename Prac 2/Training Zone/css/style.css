@@ -1,0 +1,241 @@
+/*
+Author: Amie Phyo
+Date: 12.10.2025
+File Name: style.css
+*/
+
+/* CSS reset */
+body, header, nav, main, footer, h1, div, img, ul {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body { 
+    background-color: #000000;
+    font-family: Verdana, Arial, sans-serif;
+    color: #fff;
+} 
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Header */
+header {
+    position: -webkit-sticky;
+    position: sticky;
+    background-color: #000;
+    top: 0;
+    text-align: center;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+header h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+
+header img {
+    display: block;
+    margin: 0 auto;
+    max-width: 80%;
+    height: auto;
+}
+
+
+/* Navigation */
+nav {
+    width: 100%;
+    margin: 1em 0;
+    text-align: center;
+}
+
+nav ul { 
+    list-style-type: none; 
+    text-align: center; 
+}
+
+nav li{
+    display: block;
+    font-size: 1.75em;
+    font-weight: bold;
+    border-top: 1px solid #fff;
+}
+
+nav li a{
+    display: inline-block;
+    color: #fff;
+    text-align: center;
+    padding: 0.5em 1em;
+    text-decoration: none;
+}
+
+/* Main content */
+main {
+    clear: both;
+    background-color: #ffffff;
+    color: #000;
+    padding: 2%;
+    font-size: 1.15em;
+}
+
+main h2 {
+    color: #333333;
+}
+
+main ul {
+    list-style-type: square;
+    margin-left: 2em;
+}
+
+/* Footer */
+footer {
+    clear: both;
+    background-color: #000000;
+    padding: 1em 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 0.75em;
+    color: #ffffff;
+    padding: 0.5em;
+}
+
+footer p a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Sections */
+#courses, #about, #faq, #contact {
+    background-color: #f2f2f2;
+    color: #000;
+    padding: 1% 2%;
+    margin: 1em 0;
+}
+
+#contact {
+    text-align: center;
+}
+
+#contact a {
+    color: #666600; 
+    text-decoration: none;
+}
+
+header, nav, main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 630px) {
+
+    .mobile {
+        display: none;
+    }
+
+    .tablet-desktop {
+        display: block;
+    }
+
+    header {
+        position: static;
+        background-color: #000;
+        text-align: center;
+        padding-bottom: 2%;
+    }
+
+    header img {
+        max-width: 60%;
+    }
+
+    nav {
+        background-color: #000;
+        text-align: center;
+        margin-bottom: 2%;
+        padding-top: 0.5em;
+        padding-bottom: 0.5em;
+    }
+
+    nav ul {
+        text-align: center;
+        padding: 0;
+        margin: 0;
+    }
+
+    nav li {
+        display: inline-block;        
+        border-top: none;            
+        border-right: 1px solid #fff;
+        font-size: 1.25em;
+        margin: 0;
+    }
+
+    nav li:last-child {
+        border-right: none;
+    }
+
+    nav li a {
+        display: block;
+        padding: 0.5em 0.75em;
+    }
+
+    main {
+        font-size: 1.1em;
+    }
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 769px) {
+
+    header {
+        width: 25%;
+        float: left;
+        text-align: center;
+        padding-bottom: 0;
+        background-color: #000;
+    }
+
+    header img {
+        max-width: 80%;
+    }
+
+    nav {
+        float: right;
+        width: 70%;
+        margin: 4em 1em 0 0;
+        background-color: #000;
+        text-align: right;
+        padding: 0;
+    }
+
+    nav ul {
+        text-align: right;
+    }
+
+    nav li {
+        border: none;                 
+        display: inline-block;
+        font-size: 1.2em;
+    }
+
+    nav li a {
+        padding: 0.5em 1em;
+    }
+
+    main {
+        clear: left;
+        font-size: 1.15em;
+    }
+
+    main h2 {
+        font-size: 1.4em;
+    }
+}
+
